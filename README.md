@@ -4,6 +4,12 @@ A mobile-friendly multilingual digital menu developed for Scoops Café & Gelato 
 
 **[View the live menu](https://scoopscafe.lanzarote.workers.dev/)**
 
+## Screenshots
+
+![Scoops Café digital menu — screenshot 1](./scoopsmenu1.png)
+
+![Scoops Café digital menu — screenshot 2](./scoopsmenu2.png)
+
 ## What it does
 
 - Supports English, Spanish, German and French with an in-page language switcher.
