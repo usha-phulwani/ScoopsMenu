@@ -4,6 +4,10 @@ A mobile-friendly multilingual digital menu developed for Scoops Café & Gelato 
 
 **[View the live menu](https://scoopscafe.lanzarote.workers.dev/)**
 
+## Scan the menu QR code
+
+<img src="./SCOOPSQR.png" alt="Scoops Café digital menu QR code" width="300" />
+
 ## Screenshots
 
 ![Scoops Café digital menu — screenshot 1](./scoopsmenu1.png)
